@@ -39,7 +39,8 @@ computer (localhost); write to support@sitehound.app if your client needs anothe
 
 ## Signing in
 
-Every call needs a Sitehound account, so the client asks you to sign in when you connect.
+The tool list and one `check_website` a day (per network) work without an account. Everything else needs a Sitehound
+account, so the client asks you to sign in when you connect or when you first use one of those tools.
 
 - Sign in with Google, or with a link Sitehound emails you. A new account is made as you sign in, with 3 free
   searches.
