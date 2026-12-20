@@ -1,9 +1,12 @@
 # Sitehound MCP server
 
-[Sitehound](https://sitehound.app) finds clients for web designers and agencies: local businesses whose website is
-missing, broken, not built for phones, not secure, out of date, or not usable by AI agents. Its remote MCP server lets
-Claude, ChatGPT and other MCP clients run Sitehound searches, read the leads with the reason and proof for each, check
-a single website, and keep track of who you've called.
+[Sitehound](https://sitehound.app) finds clients for web designers, developers and agencies. Name a trade and a town
+("plumbers in Austin, TX") and it finds the local businesses whose website is missing, broken, not mobile-friendly, not
+secure, out of date, or not usable by AI agents, with the proof for each and their contact details.
+
+Its remote MCP server brings that into Claude, ChatGPT and any other MCP client, so you can ask things like "find me web
+design clients", "which dentists near me have a bad website?" or "is example.com broken on phones?", read the leads with
+the reason for each, check a single website, and keep track of who you've called.
 
 This repository holds the server's public documentation and its [MCP Registry](https://registry.modelcontextprotocol.io)
 entry (`server.json`). The server itself is hosted by Sitehound; there is nothing to install or run.
