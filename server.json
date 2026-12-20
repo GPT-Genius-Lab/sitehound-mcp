@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.sitehound/sitehound",
+  "title": "Sitehound",
+  "description": "Find web design clients: local businesses whose website is missing, broken or not mobile-friendly.",
+  "version": "1.0.1",
+  "websiteUrl": "https://sitehound.app",
+  "repository": {
+    "url": "https://github.com/GPT-Genius-Lab/sitehound-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://sitehound.app/mcp" }
+  ]
+}
